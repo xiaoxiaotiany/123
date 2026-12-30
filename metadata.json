@@ -1,0 +1,6 @@
+{
+  "name": "丝韵工坊 · Atelier Silk 3D 丝袜模拟器",
+  "description": "沉浸式 3D 丝袜拟真模拟器，支持黑丝、白丝、渔网、肉丝、蕾丝过膝等多款材质切换、实时交互撕裂抽丝与镜头姿态调节。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
